@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Library Management System</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+
+body{
+    background:#f5f7fa;
+}
+
+.hero{
+    background:linear-gradient(135deg,#0d6efd,#1f4ea7);
+    color:white;
+    padding:90px 0;
+}
+
+.book-card img{
+    height:250px;
+    object-fit:cover;
+}
+
+.card{
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+footer{
+    background:#212529;
+    color:white;
+    padding:30px;
+    margin-top:60px;
+}
+
+.search-box{
+    max-width:700px;
+    margin:auto;
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div class="container text-center">
+
+<h1 class="display-4 fw-bold">
+
+Welcome to Library Management System
+
+</h1>
+
+<p class="lead">
+
+Search, borrow and manage your favorite books online.
+
+</p>
+
+<div class="search-box mt-5">
+
+<div class="input-group">
+
+<input
+id="search"
+class="form-control form-control-lg"
+placeholder="Search by title, author or category">
+
+<button
+class="btn btn-warning btn-lg"
+onclick="searchBook()">
+
+<i class="bi bi-search"></i>
+
+Search
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Statistics -->
+
+<section class="container py-5">
+
+<div class="row g-4 text-center">
+
+<div class="col-md-3">
+
+<div class="card shadow">
+
+<div class="card-body">
+
+<i class="bi bi-book display-5 text-primary"></i>
+
+<h2>2,450</h2>
+
+<p>Books</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card shadow">
+
+<div class="card-body">
+
+<i class="bi bi-tags display-5 text-success"></i>
+
+<h2>45</h2>
+
+<p>Categories</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card shadow">
+
+<div class="card-body">
+
+<i class="bi bi-people display-5 text-danger"></i>
+
+<h2>1,200</h2>
+
+<p>Members</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card shadow">
+
+<div class="card-body">
+
+<i class="bi bi-arrow-repeat display-5 text-warning"></i>
+
+<h2>530</h2>
+
+<p>Borrowed</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Featured Books -->
+
+<section class="container">
+
+<h2 class="text-center mb-5">
+
+Featured Books
+
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="card shadow book-card">
+
+<img src="https://picsum.photos/400/250?1">
+
+<div class="card-body">
+
+<h5>Java Programming</h5>
+
+<p>Author : James Gosling</p>
+
+<p class="text-success fw-bold">
+
+Available
+
+</p>
+
+<a href="borrow.html" class="btn btn-primary w-100">
+Borrow Book
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card shadow book-card">
+
+<img src="https://picsum.photos/400/250?2">
+
+<div class="card-body">
+
+<h5>Spring Boot Microservices</h5>
+
+<p>Author : Craig Walls</p>
+
+<p class="text-success fw-bold">
+
+Available
+
+</p>
+
+<a href="borrow.html" class="btn btn-success w-100">
+Borrow Book
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card shadow book-card">
+
+<img src="https://picsum.photos/400/250?3">
+
+<div class="card-body">
+
+<h5>Database Design</h5>
+
+<p>Author : Oracle</p>
+
+<p class="text-success fw-bold">
+
+Available
+
+</p>
+
+<a href="borrow.html" class="btn btn-danger w-100">
+Borrow Book
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Services -->
+
+<section class="container py-5">
+
+<h2 class="text-center mb-4">
+
+Our Services
+
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-3">
+
+<div class="card text-center shadow">
+
+<div class="card-body">
+
+<i class="bi bi-book display-4 text-primary"></i>
+
+<h5>Book Search</h5>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card text-center shadow">
+
+<div class="card-body">
+
+<i class="bi bi-arrow-left-right display-4 text-success"></i>
+
+<h5>Borrow Books</h5>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card text-center shadow">
+
+<div class="card-body">
+
+<i class="bi bi-clock-history display-4 text-warning"></i>
+
+<h5>Borrow History</h5>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card text-center shadow">
+
+<div class="card-body">
+
+<i class="bi bi-phone display-4 text-danger"></i>
+
+<h5>Online Support</h5>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<div class="container text-center">
+
+<h4>Library Management System</h4>
+
+<p>
+
+<i class="bi bi-envelope"></i>
+
+library@example.com
+
+|
+
+<i class="bi bi-telephone"></i>
+
++855 12 345 678
+
+</p>
+
+<p>
+
+Copyright © 2026
+
+</p>
+
+</div>
+
+</footer>
+
+<script>
+
+function searchBook(){
+
+let keyword=document.getElementById("search").value;
+
+if(keyword==""){
+
+alert("Please enter a book name.");
+
+return;
+
+}
+
+alert("Searching : "+keyword);
+
+}
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

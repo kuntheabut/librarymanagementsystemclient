@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Books - Library Management System</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+body{
+    background:#f5f7fa;
+}
+
+.navbar-brand{
+    font-weight:bold;
+}
+
+.book-card{
+    transition:.3s;
+    border:none;
+}
+
+.book-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.book-card img{
+    height:260px;
+    object-fit:cover;
+}
+
+.badge{
+    font-size:14px;
+}
+
+footer{
+    background:#212529;
+    color:white;
+    margin-top:50px;
+    padding:25px;
+}
+</style>
+
+</head>
+
+<body>
+   
+<!-- Navbar -->
+
+
+
+<!-- Header -->
+
+<section class="bg-light py-5">
+
+<div class="container">
+
+<!-- <h2 class="fw-bold text-center">
+Library Books
+</h2> -->
+
+<p class="text-center text-muted">
+Browse and borrow your favorite books.
+</p>
+
+</div>
+
+</section>
+
+<!-- Search -->
+
+<div class="container mt-4">
+
+<div class="row g-3">
+
+<div class="col-md-8">
+
+<input
+type="text"
+class="form-control"
+placeholder="Search by title or author..."
+id="searchInput">
+
+</div>
+
+<div class="col-md-4">
+
+<select class="form-select" id="category">
+
+<option>All Categories</option>
+<option>Programming</option>
+<option>Database</option>
+<option>Networking</option>
+<option>Artificial Intelligence</option>
+<option>Business</option>
+
+</select>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Books -->
+
+<div class="container py-5">
+
+<div class="row g-4">
+
+<!-- Book -->
+
+<div class="col-lg-3 col-md-6">
+
+<div class="card book-card shadow">
+
+<img src="https://picsum.photos/300/400?1" class="card-img-top">
+
+<div class="card-body">
+
+<h5>Java Programming</h5>
+
+<p class="text-muted">
+James Gosling
+</p>
+
+<span class="badge bg-success">
+Available
+</span>
+
+<hr>
+
+<button class="btn btn-primary w-100">
+Borrow
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Book -->
+
+<div class="col-lg-3 col-md-6">
+
+<div class="card book-card shadow">
+
+<img src="https://picsum.photos/300/400?2">
+
+<div class="card-body">
+
+<h5>Spring Boot</h5>
+
+<p class="text-muted">
+Craig Walls
+</p>
+
+<span class="badge bg-success">
+Available
+</span>
+
+<hr>
+
+<button class="btn btn-success w-100">
+Borrow
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Book -->
+
+<div class="col-lg-3 col-md-6">
+
+<div class="card book-card shadow">
+
+<img src="https://picsum.photos/300/400?3">
+
+<div class="card-body">
+
+<h5>Database Design</h5>
+
+<p class="text-muted">
+Oracle Press
+</p>
+
+<span class="badge bg-danger">
+Borrowed
+</span>
+
+<hr>
+
+<button class="btn btn-secondary w-100" disabled>
+Unavailable
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Book -->
+
+<div class="col-lg-3 col-md-6">
+
+<div class="card book-card shadow">
+
+<img src="https://picsum.photos/300/400?4">
+
+<div class="card-body">
+
+<h5>Python Programming</h5>
+
+<p class="text-muted">
+Mark Lutz
+</p>
+
+<span class="badge bg-success">
+Available
+</span>
+
+<hr>
+
+<button class="btn btn-warning w-100">
+Borrow
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Book -->
+
+<div class="col-lg-3 col-md-6">
+
+<div class="card book-card shadow">
+
+<img src="https://picsum.photos/300/400?5">
+
+<div class="card-body">
+
+<h5>Machine Learning</h5>
+
+<p class="text-muted">
+Andrew Ng
+</p>
+
+<span class="badge bg-success">
+Available
+</span>
+
+<hr>
+
+<button class="btn btn-primary w-100">
+Borrow
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Book -->
+
+<div class="col-lg-3 col-md-6">
+
+<div class="card book-card shadow">
+
+<img src="https://picsum.photos/300/400?6">
+
+<div class="card-body">
+
+<h5>Networking Basics</h5>
+
+<p class="text-muted">
+Cisco Press
+</p>
+
+<span class="badge bg-success">
+Available
+</span>
+
+<hr>
+
+<button class="btn btn-success w-100">
+Borrow
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Book -->
+
+<div class="col-lg-3 col-md-6">
+
+<div class="card book-card shadow">
+
+<img src="https://picsum.photos/300/400?7">
+
+<div class="card-body">
+
+<h5>Linux Administration</h5>
+
+<p class="text-muted">
+Red Hat
+</p>
+
+<span class="badge bg-danger">
+Borrowed
+</span>
+
+<hr>
+
+<button class="btn btn-secondary w-100" disabled>
+Unavailable
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Book -->
+
+<div class="col-lg-3 col-md-6">
+
+<div class="card book-card shadow">
+
+<img src="https://picsum.photos/300/400?8">
+
+<div class="card-body">
+
+<h5>Cloud Computing</h5>
+
+<p class="text-muted">
+AWS Academy
+</p>
+
+<span class="badge bg-success">
+Available
+</span>
+
+<hr>
+
+<button class="btn btn-primary w-100">
+Borrow
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Pagination -->
+
+<nav class="mt-5">
+
+<ul class="pagination justify-content-center">
+
+<li class="page-item disabled">
+<a class="page-link">Previous</a>
+</li>
+
+<li class="page-item active">
+<a class="page-link">1</a>
+</li>
+
+<li class="page-item">
+<a class="page-link">2</a>
+</li>
+
+<li class="page-item">
+<a class="page-link">3</a>
+</li>
+
+<li class="page-item">
+<a class="page-link">Next</a>
+</li>
+
+</ul>
+
+</nav>
+
+</div>
+
+<footer>
+
+<div class="container text-center">
+
+<h5>Library Management System</h5>
+
+<p>
+Email: library@example.com |
+Phone: +855 12 345 678
+</p>
+
+<p>
+© 2026 All Rights Reserved.
+</p>
+
+</div>
+
+</footer>
+
+<script>
+const searchInput = document.getElementById("searchInput");
+
+searchInput.addEventListener("keyup", function(){
+
+let filter = this.value.toLowerCase();
+
+let cards = document.querySelectorAll(".book-card");
+
+cards.forEach(card=>{
+
+let text = card.innerText.toLowerCase();
+
+card.parentElement.style.display =
+text.includes(filter) ? "block" : "none";
+
+});
+
+});
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
